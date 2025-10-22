@@ -1,0 +1,350 @@
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+
+.menu a:hover {
+  color: #b77db4;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.843);
+  z-index: 100;
+  border-bottom: 1px solid black;
+  margin: 0;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  text-align: center;
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+}
+
+nav a {
+  text-decoration: none;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-style: normal;
+  color: black;
+  padding: 7em;
+}
+
+.rayelogo {
+  display: none;
+}
+
+/* burgermenu */
+
+@media screen and (width < 800px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+    padding-top: 1.5em;
+  }
+
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+  }
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 94px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+  nav.active .menu a {
+    font-size: 24px;
+  }
+
+  .rayelogo {
+    display: flex;
+    position: absolute;
+    right: 65%;
+    list-style: none;
+  }
+}
+
+/* Logo i menu */
+
+.Indexraye {
+  font-family: "Rubik Mono One", monospace;
+}
+
+/* profil ikon */
+.profilikon {
+  justify-self: right;
+  margin-right: 3em;
+  padding-top: 0.5em;
+}
+
+/* Section 1 */
+
+.grid_1-1 {
+  border-bottom: 1px solid black;
+}
+
+/* overskrift  */
+
+.Raye {
+  text-align: center;
+  margin-top: 3em;
+  font-family: "Rubik Mono One", monospace;
+  font-size: xxx-large;
+}
+
+.Fanpage {
+  text-align: center;
+  font-family: "Rubik Mono One", monospace;
+  font-size: large;
+}
+
+.forsidep {
+  text-align: center;
+
+  margin-top: 3em;
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+  margin-bottom: 40em;
+}
+
+/* Nodebilledet */
+.image {
+  position: absolute;
+  top: 11%; /* justér højden på billedet */
+  right: 3%; /* hvor langt mod højre billedet skal stå */
+  transform: rotate(20deg); /* gør billedet skråt */
+}
+
+.image img {
+  width: 300px; /* ændre størrelsen */
+  height: auto;
+  opacity: 0.4;
+}
+
+.image2 {
+  position: absolute;
+  bottom: -3%; /* justér højden på billedet */
+  left: 10%; /* hvor langt mod højre billedet skal stå */
+  transform: rotate(25deg); /* gør billedet skråt */
+}
+
+.image2 img {
+  width: 180px; /* ændre størrelsen */
+  height: auto;
+  opacity: 0.6;
+}
+
+.image3 {
+  position: absolute;
+  bottom: -5%; /* justér højden på billedet */
+  right: 15%; /* hvor langt mod højre billedet skal stå */
+  transform: rotate(1deg); /* gør billedet skråt */
+}
+
+.image3 img {
+  width: 380px; /* ændre størrelsen */
+  height: auto;
+}
+
+/* Section 2 */
+
+.Opdag {
+  font-family: "Rubik Mono One", monospace;
+  font-size: xx-large;
+  padding-left: 3em;
+  padding-top: 4em;
+}
+
+.card-headline {
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+}
+
+/* billede center  */
+
+.grid_1-1-1 {
+  border-bottom: 1px solid black;
+}
+
+/* billede hover */
+
+.image-button img {
+  display: block;
+  border: 2px solid transparent;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.image-button:hover img {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  object-fit: cover;
+  opacity: 1;
+}
+
+/* section 3 */
+
+.section3 {
+  padding-top: 20em;
+  padding-bottom: 15em;
+}
+
+.fanklub {
+  font-family: "Rubik Mono One", monospace;
+  font-size: large;
+  text-align: center;
+}
+
+.opretprofil-button {
+  text-decoration: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+}
+
+.opretprofil-button a {
+  border: 2px solid black;
+  text-decoration: none;
+  color: black;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-left: 100px;
+  padding-right: 100px;
+
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+}
+
+.opretprofil-button:hover {
+  font-weight: 800;
+}
+
+/* .section3 {
+} */
+
+footer {
+  border-top: 1px solid black;
+  padding: 2em;
+}
+
+/* musik side */
+
+.overskrift {
+  margin-top: 4em;
+  font-family: "Rubik Mono One", monospace;
+  font-size: x-large;
+  padding-left: 3em;
+}
+
+.paragraf {
+  margin-top: 3em;
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+  padding-left: 2.5em;
+  font-size: larger;
+}
+
+.spotify-card {
+  height: 100%;
+  width: 100%;
+  padding-left: 5em;
+}
+
+.spotify-card iframe {
+  aspect-ratio: 1 / 1; /* Holder kortet kvadratisk (perfekt til cirkler) */
+  border-radius: 50%; /* Gør formen cirkulær */
+  overflow: hidden; /* Klipper alt der stikker udenfor */
+  max-width: 400px; /* Begrænser størrelsen på desktop */
+  width: 100%; /* Fylder hele containeren */
+  position: relative;
+}
+
+.usynligtekst {
+  color: white;
+}
+/* node ikoner */
+
+/* koncert side */
+
+.koncertmain {
+  margin-right: 20em;
+  margin-left: 20em;
+}
+
+.underoverskrift {
+  font-size: large;
+  font-family: "Quicksand", sans-serif;
+  font-style: normal;
+  font-size: larger;
+}
+
+.image4 {
+  position: absolute;
+  top: 11%; /* justér højden på billedet */
+  right: 3%; /* hvor langt mod højre billedet skal stå */
+  transform: rotate(-20deg); /* gør billedet skråt */
+  opacity: 0.6;
+}
+
+.image4 img {
+  width: 300px; /* ændre størrelsen */
+  height: auto;
+}
+
+.flexbox {
+  padding-bottom: 1.5em;
+}
+
+.billet_knap a {
+  font-family: "Quicksand", sans-serif;
+  text-decoration: none;
+  color: black;
+  border: 2px solid black;
+  display: block;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.billet_knap:hover {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.billet_knap {
+  align-self: center;
+}

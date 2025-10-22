@@ -1,0 +1,68 @@
+.grid_1-1-1 {
+  display: flex;
+  flex-direction: column;
+}
+.opdag {
+  text-align: center;
+}
+.card {
+  justify-items: center;
+}
+
+@media (width > 800px) {
+  /* Forside - main */
+
+  /* koncerter\ */
+
+  /* Section 1 */
+
+  /* section 2 */
+  .grid_1-1-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+
+  .card {
+    justify-items: center;
+  }
+
+  /* section 3 */
+
+  /* musik side */
+
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-bottom: 10em;
+  }
+
+  .spotify-card iframe {
+    justify-items: center;
+  }
+
+  .fanplaylister {
+    grid-column: 1 / 2;
+    grid-row: 3 / 5;
+  }
+  .fanplaylister2 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+  .fanplaylister3 {
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+  }
+
+  .noder1 {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+  }
+
+  /* koncert side */
+
+  .flexbox {
+    display: flex;
+    justify-content: space-between;
+  }
+}
